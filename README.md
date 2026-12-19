@@ -2,7 +2,7 @@
 
 Analyse des données des compteurs vélo permanents de la Ville de Paris, croisées avec le Baromètre vélo 2025 (FUB) et la météo, pour visualiser les horaires et zones d'affluence et aider à prioriser les améliorations des aménagements cyclables.
 
-> Projet fil rouge — cursus Data Analyst (Mines Paris). Travail d'équipe : voir [AUTHORS.md](AUTHORS.md) (Marie, Ghizlane Ajouhi, Mohammed).
+> Projet fil rouge — cursus Data Analyst (Mines Paris). Travail d'équipe : voir [AUTHORS.md](AUTHORS.md) (Ghizlane AJOUHI et 2 collaborateurs).
 
 ## Questions traitées
 - Quand et où le trafic cycliste est-il le plus dense (heures, jours, saisonnalité, météo) ?
