@@ -1,0 +1,19 @@
+# Déduit des imports des notebooks et utilitaires (versions non figées à l'origine)
+pandas
+numpy
+matplotlib
+seaborn
+geopandas
+shapely
+folium
+requests
+scikit-learn
+missingno
+wordcloud
+nltk
+spacy
+spacy-lefff
+gdown
+selenium
+nbconvert
+ipython
