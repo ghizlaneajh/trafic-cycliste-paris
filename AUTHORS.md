@@ -1,9 +1,5 @@
 # Auteurs
 
-Projet fil rouge « Trafic cycliste à Paris » réalisé en équipe :
+Projet fil rouge « Trafic cycliste à Paris », réalisé en équipe par **Ghizlane AJOUHI et 2 collaborateurs**.
 
-- un collaborateur
-- Ghizlane AJOUHI
-- un collaborateur
-
-Chaque notebook et chaque partie du rapport Power BI restent attribués à leur auteur d'origine dans l'historique du projet ; cette version nettoyée ne réattribue aucun travail.
+Le travail d'équipe couvre la collecte, le nettoyage, l'analyse géospatiale, le score météo et le rapport Power BI.

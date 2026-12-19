@@ -81,3 +81,14 @@ Vérification rapide après clone : exécuter `notebooks/00_demonstration.ipynb`
 ## Rapport Power BI
 
 Ouvrir `reports/Rapport_trafic_cycliste.pbip` dans Power BI Desktop, renseigner une fois le paramètre **DossierProjet** (dossier racine du dépôt cloné, via Transformer les données > Gérer les paramètres), puis actualiser : les tables lisent les CSV locaux de `data/processed/`. Captures des pages principales dans `docs/captures/`.
+
+
+## Graphiques clés
+
+![Carte des compteurs](notebooks/images/carte_compteurs.png)
+
+*Carte des compteurs : le réseau est concentré sur quelques axes majeurs.*
+
+![Débit souhaité et aménagements](notebooks/images/debit_souhaite_amenagements.png)
+
+*Débit souhaité et aménagements : le ressenti des usagers éclaire la priorisation.*
