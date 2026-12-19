@@ -1,4 +1,4 @@
-# Trafic cycliste à Paris — Python, géospatial et Power BI
+# Anticiper la saturation cycliste à Paris pour mieux aménager la ville
 
 Analyse des compteurs vélo permanents de la Ville de Paris, croisés avec le Baromètre vélo 2025 (FUB) et la météo Météo-France, pour identifier les zones et périodes d'affluence, les points dangereux perçus et prioriser les aménagements cyclables.
 
